@@ -30,7 +30,7 @@
 **2️⃣ ابعته للإيجنت** مع الرسالة دي:
 
 ```text
-ثبّت المهارة دي من المستودع ده: https://github.com/USERNAME/REPO
+ثبّت المهارة دي من المستودع ده: https://github.com/Neraura-Labs/muse-video-skill/tree/main
 ```
 
 **3️⃣ استنى تأكيد الإيجنت** إن المهارة اتثبتت. لازم المجلدات دي تفضل كلها مع بعض لأنها جزء من المهارة: `references/` `fonts/` `examples/` `audio_assets/` `agents/`
